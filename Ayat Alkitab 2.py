@@ -33,6 +33,6 @@ if st.button("Ambil Ayat ✨"):
             ayat_terpilih = pd.Series(daftar_ayat).sample(1).iloc[0]
             st.success(f"Halo *{nama.strip()}* ({kategori}), ini ayat untukmu:")
             st.info(f"“{ayat_terpilih}”")
-            st.balloons()
+            st.snow()
         else:
             st.error("Belum ada ayat di sheet kategori ini.")
