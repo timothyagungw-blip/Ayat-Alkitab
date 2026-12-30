@@ -3,7 +3,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Ayat Alkitab Pilihan", page_icon="📖")
 st.title("📖 Ayat Alkitab Natal dari Keluarga Besar Moesono")
-st.write("Vellysa@2026")
+st.write("Tito@2026")
 st.write("Pilih kategorimu dan dapatkan satu ayat Alkitab spesial:")
 
 # Ganti SHEET_ID dan gid masing-masing ya gaes
